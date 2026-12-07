@@ -10,6 +10,7 @@ on:
         default: 10
 env:
   TZ: 'Europe/Brussels'
+  UV_SKIP_WHEEL_FILENAME_CHECK: '1'
 
 jobs:
   sync:
